@@ -12,6 +12,7 @@
     "@octokit/rest": "^21.0.2",
     "@supabase/ssr": "^0.5.1",
     "@supabase/supabase-js": "^2.45.4",
+    "@vercel/analytics": "^2.0.1",
     "classnames": "^2.5.1",
     "date-fns": "^4.1.0",
     "firebase": "^10.13.1",
